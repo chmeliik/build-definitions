@@ -44,7 +44,7 @@ var (
 )
 
 const pipelineCompletionRetries = 2
-const verifyECTaskBundle = "quay.io/conforma/tekton-task:konflux@sha256:775cbfaa5361bd39d7cf8816c1c31b85c862609fb70ee76afa7d5a8b7d839517"
+const verifyECTaskBundle = "quay.io/conforma/tekton-task:konflux@sha256:8fface6e004e2193b4ff2c566e266088e26945b78014c0e82f354acd8b6b8c8e"
 
 type TestBranches struct {
 	RepoName       string
